@@ -185,8 +185,6 @@ Questions, feedback, and research discussions about VolumeProbe are welcome. Rea
 
 Please cite the VolumeProbe paper when using our method or code in your research. A GitHub star ⭐ is also appreciated if you find the project useful.
 
-We will provide the BibTeX reference here after the preprint is published on arXiv.
-
 ```bibtex
 @article{liu2026look,
   title={Where to Look Matters: Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning},
