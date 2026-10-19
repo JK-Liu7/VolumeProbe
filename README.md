@@ -3,10 +3,8 @@
   <h2>Where to Look Matters:<br>Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning</h2>
 
   <p>
-    <!-- arXiv URL: -->
-    <img src="https://img.shields.io/badge/arXiv-65C1B9?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv (coming soon)">
-    <!-- Paper URL: -->
-    <img src="https://img.shields.io/badge/paper-3A97DC?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="Paper (coming soon)">
+    <a href="https://arxiv.org/abs/2610.13915/"><img src="https://img.shields.io/badge/arXiv-65C1B9?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv">
+    <a href="https://arxiv.org/pdf/2610.13915"><img src="https://img.shields.io/badge/paper-3A97DC?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="Paper">
     <a href="https://volumeprobe.github.io/"><img src="https://img.shields.io/badge/Project_Page-674CE2?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Project Page"></a>
   </p>
 
@@ -190,5 +188,10 @@ Please cite the VolumeProbe paper when using our method or code in your research
 We will provide the BibTeX reference here after the preprint is published on arXiv.
 
 ```bibtex
-
+@article{liu2026look,
+  title={Where to Look Matters: Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning},
+  author={Liu, Junkai and Zhang, Le},
+  journal={arXiv preprint arXiv:2610.13915},
+  year={2026}
+}
 ```
