@@ -27,7 +27,6 @@
 - [🔎 Overview](#-overview)
 - [🎯 Motivation](#-motivation)
 - [💡 Key Ideas and Features](#-key-ideas-and-features)
-- [📊 Experimental Scope](#-experimental-scope)
 - [🗂️ Dataset](#️-dataset)
 - [📁 Repository Layout](#-repository-layout)
 - [🛠️ Usage](#️-usage)
