@@ -8,7 +8,7 @@
     <a href="https://volumeprobe.github.io/"><img src="https://img.shields.io/badge/Project_Page-674CE2?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Project Page"></a>
   </p>
 
-  **[📄 Paper](https://arxiv.org/pdf/2610.13915) · [🖼️ Poster](asset/VolumeProbe_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://volumeprobe.github.io/)**
+  **[📄 Paper](https://arxiv.org/pdf/2610.13915) · [🖼️ Poster](assets/VolumeProbe_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://volumeprobe.github.io/)**
 
   <p>
     <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a>,
