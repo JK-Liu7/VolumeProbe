@@ -3,18 +3,23 @@
   <h2>Where to Look Matters:<br>Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning</h2>
 
   <p>
-    <a href="https://arxiv.org/abs/2610.13915/"><img src="https://img.shields.io/badge/arXiv-65C1B9?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv">
-    <a href="https://arxiv.org/pdf/2610.13915"><img src="https://img.shields.io/badge/paper-3A97DC?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="Paper">
-    <a href="https://volumeprobe.github.io/"><img src="https://img.shields.io/badge/Project_Page-674CE2?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Project Page"></a>
+    <a href="https://arxiv.org/abs/2610.13915/"><img src="https://img.shields.io/badge/arXiv-65C1B9?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="arXiv"></a>
+    <a href="https://arxiv.org/pdf/2610.13915"><img src="https://img.shields.io/badge/paper-3A97DC?style=for-the-badge&amp;logo=arxiv&amp;logoColor=white" alt="Paper"></a>
+    <a href="https://volumeprobe.github.io/"><img src="https://img.shields.io/badge/Project_Page-674CE2?style=for-the-badge" alt="Project Page"></a>
   </p>
 
-  **[📄 Paper](https://arxiv.org/pdf/2610.13915) · [🖼️ Poster](assets/VolumeProbe_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://volumeprobe.github.io/)**
+  <p>
+    <strong>
+      <a href="https://arxiv.org/pdf/2610.13915">📄 Paper</a> ·
+      <a href="assets/VolumeProbe_NeurIPS_2026_Poster.pdf">🖼️ Poster</a> ·
+      <a href="https://volumeprobe.github.io/">🌐 Website</a>
+    </strong>
+  </p>
 
   <p>
     <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a>,
     <a href="https://scholar.google.com/citations?hl=en&amp;user=gpbEdHEAAAAJ">Le Zhang</a>
   </p>
-  
 </div>
 
 **VolumeProbe** is a training-free, plug-and-play sub-volume sampling framework for **3D medical self-supervised learning**. It replaces random cropping with an offline probe bank, improving observations under the **same crop budget** while keeping the SSL backbone and training objective unchanged.
