@@ -8,15 +8,14 @@
     <a href="https://volumeprobe.github.io/"><img src="https://img.shields.io/badge/Project_Page-674CE2?style=for-the-badge&amp;logo=web&amp;logoColor=white" alt="Project Page"></a>
   </p>
 
+  **[📄 Paper](https://arxiv.org/pdf/2610.13915) · [🖼️ Poster](asset/VolumeProbe_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://volumeprobe.github.io/)**
+
   <p>
     <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a>,
     <a href="https://scholar.google.com/citations?hl=en&amp;user=gpbEdHEAAAAJ">Le Zhang</a>
   </p>
-
-  <p>School of Engineering, University of Birmingham</p>
+  
 </div>
-
-**[📄 Paper](https://arxiv.org/pdf/2610.13915) · [🖼️ Poster](asset/VolumeProbe_NeurIPS_2026_Poster.pdf) · [🌐 Website](https://volumeprobe.github.io/)**
 
 **VolumeProbe** is a training-free, plug-and-play sub-volume sampling framework for **3D medical self-supervised learning**. It replaces random cropping with an offline probe bank, improving observations under the **same crop budget** while keeping the SSL backbone and training objective unchanged.
 
