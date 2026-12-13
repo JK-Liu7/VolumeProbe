@@ -17,7 +17,7 @@
   </p>
 
   <p>
-    <a href="https://scholar.google.com/citations?user=w6XeRtAAAAAJ">Junkai Liu</a>,
+    <a href="https://junkailiu7.github.io/">Junkai Liu</a>,
     <a href="https://scholar.google.com/citations?hl=en&amp;user=gpbEdHEAAAAJ">Le Zhang</a>
   </p>
 </div>
