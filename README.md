@@ -191,10 +191,10 @@ Questions, feedback, and research discussions about VolumeProbe are welcome. Rea
 Please cite the VolumeProbe paper when using our method or code in your research. A GitHub star ⭐ is also appreciated if you find the project useful.
 
 ```bibtex
-@article{liu2026look,
+@inproceedings{liu2026where,
   title={Where to Look Matters: Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning},
-  author={Liu, Junkai and Zhang, Le},
-  journal={arXiv preprint arXiv:2610.13915},
-  year={2026}
+  author={Junkai Liu and Le Zhang},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+  year={2026},
 }
 ```
